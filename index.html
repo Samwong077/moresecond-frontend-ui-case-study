@@ -7,13 +7,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
     <!-- CSS -->
-    <link href="assets/bootstrap/css/bootstrap.css" rel="stylesheet" /> <!-- CSS: Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" /> <!-- CSS: Bootstrap -->
     <link rel="stylesheet" type="text/css" href="css/styles.css" /> <!-- CSS: Own css  -->
     <!-- Vendor CSS Files -->
-    <link href="assets/swiper/swiper-bundle.css" rel="stylesheet">
-    <link href="assets/bootstrap/icons/bootstrap-icons-1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="css/demo.css">
 </head>
 
 <body>
@@ -28,10 +29,10 @@
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4">
                     <li class="nav-item mx-2"><a class="nav-link active" aria-current="page" href="index.html">Home</a>
                     </li>
-                    <li class="nav-item mx-2"><a class="nav-link" href="shop_Wears.html">Wearing</a></li>
-                    <li class="nav-item mx-2"><a class="nav-link" href="shop_Electronics.html">Electronics</a></li>
-                    <li class="nav-item mx-2"><a class="nav-link" href="shop_Living.html">Living</a></li>
-                    <li class="nav-item mx-2"><a class="nav-link" href="shop_Luxury.html">Luxury</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="pages/shop_Wears.html">Wearing</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="pages/shop_Electronics.html">Electronics</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="pages/shop_Living.html">Living</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="pages/shop_Luxury.html">Luxury</a></li>
                     <!-- <li class="nav-item mx-2">
                         <a class="nav-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
                             aria-controls="offcanvasRight">
@@ -43,7 +44,7 @@
                 <form class="d-flex">
                     <!-- User info button displayed after login -->
                     <button id="userBtn" type="button" class="btn btn-outline-dark d-none"
-                        onclick="window.location.href = 'account.html';">
+                        onclick="window.location.href = 'pages/account.html';">
                         <i class="bi-person-circle me-2"></i>
                         <span id="userId"></span>
                     </button>
@@ -55,7 +56,7 @@
                     </button>
                     <!-- Shopping Cart -->
                     <button id="cartBtn" type="button" class="btn btn-outline-dark"
-                        onclick="location.href='shopping_cart.html';">
+                        onclick="location.href='pages/shopping_cart.html';">
                         <i class="bi-cart4 me-2"></i>Cart
                     </button>
                 </form>
@@ -213,7 +214,7 @@
                         </div>
 
                         <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
-                            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="item.html">View
+                            <div class="text-center"><a class="btn btn-outline-dark mt-auto" href="pages/item.html">View
                                     options</a></div>
                         </div>
                     </div>
@@ -225,7 +226,7 @@
     <!-- <div class="row loadmore mb-5">
         <div class="col-lg-12 text-center">
             <button type="button" class="btn btn-outline-dark" id="load_btn"
-                onclick="window.location.href = 'shop_All.html';">Shop More</button>
+                onclick="window.location.href = 'pages/shop_All.html';">Shop More</button>
         </div>
     </div> -->
     <!-- Footer-->
@@ -236,18 +237,19 @@
         <p class="m-0 text-center text-white mt-3">info@mysite.com</p>
         <p class="m-0 text-center text-white mb-2">Tel: 123-456-7890</p>
     </footer>
+<script src="js/demo.js"></script>
 </body>
 
 <!-- Vendor JS Files -->
-<script src="assets/bootstrap/js/bootstrap.bundle.js"></script>
-<script src="assets/swiper/swiper-bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <!-- jQuery -->
-<script src="./js/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
 <!-- Own JS-->
 
-<script src="./js/axios.min.js"></script>
-<script src="js/scripts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
+
 <!-- <script src="http://cdn.suoluomei.com/common/js2.0/axios/axios.min.js"></script> -->
 
 <script>

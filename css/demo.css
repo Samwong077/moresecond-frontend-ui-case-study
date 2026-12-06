@@ -1,0 +1,8 @@
+/* Static portfolio demo enhancements; original styling remains in css/styles.css */
+.demo-banner { background:#fff4d6; color:#533e05; padding:12px 20px; text-align:center; border-bottom:1px solid #ead393; font-size:14px; }
+.demo-card-img { height:210px; object-fit:cover; }
+.demo-card { height:100%; }
+.demo-cart-row {display:flex;gap:16px;align-items:center;padding:15px;border-bottom:1px solid #ddd;flex-wrap:wrap}
+.demo-cart-row img{width:80px;height:80px;object-fit:cover}
+.demo-cart-row input{width:70px}
+.demo-action{margin:8px}

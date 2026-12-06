@@ -1,83 +1,27 @@
-# MoreSecond — Frontend E-Commerce UI Case Study
+# MoreSecond — Frontend E-Commerce UI Case Study (Static Demo)
 
-**University team project | Frontend development and UI design**
+**University team project | Frontend-focused portfolio demonstration**
 
-MoreSecond is a second-hand marketplace interface developed as part of a university team project. This repository presents the frontend case-study version, focusing on page layouts, user interactions and the shopping journey.
+This repository preserves the original MoreSecond HTML, CSS, JavaScript and image assets. The original application relied on a backend that is no longer available. A **separate static demo layer** (`js/demo.js` and `css/demo.css`) has been added so visitors can browse sample products and use a simulated shopping cart on GitHub Pages.
 
-> **Project scope:** This is an academic frontend case study, not a production e-commerce service. Backend APIs, database setup and server infrastructure were handled by another team member in the original team project. Features in this standalone repository may require the original backend to operate fully.
+## What the demo does
+- Displays sample product cards using images retained in the repository
+- Shows category pages and basic filtering/search where available
+- Adds and removes items in a browser-local demo cart, including quantity changes and subtotal
+- Clearly identifies account login and checkout as **unavailable demo-only features**
 
-## My contribution
+## Important limitations
+- Sample names, categories and prices are **demonstration data**, not recovered production records
+- No backend, real authentication, inventory, payment processing or real orders
+- Cart uses browser `localStorage` only; it is not shared between devices
+- External CSS/JavaScript dependencies use CDNs and require internet access
+- Original source files are retained under `js/`, but the old backend-dependent scripts are not executed by the static demo
 
-My role was **Frontend Developer & Website Designer**. I worked on:
+## Run locally
+Open `index.html` in a browser, or serve the folder using `python -m http.server 8000` and visit `http://localhost:8000/`.
 
-- Wireframes, user flows and shopping journey design
-- Login and registration modal interfaces
-- Shopping cart and checkout page layouts and interactions
-- Order confirmation interface
-- Consistent navigation, page layouts and UI styling
-- Cart and checkout workflow work during Sprint 2
+## Publish with GitHub Pages
+Go to **Settings → Pages → Deploy from a branch → main / (root)** and save. GitHub will show the published URL after deployment. Test the site after publishing.
 
-## Features represented in this repository
-
-- Homepage and product-category navigation
-- Product listing and detail page interfaces
-- Login and registration modals
-- Add-to-cart and shopping-cart interface
-- Checkout and order confirmation pages
-- Account dashboard layout
-- Bootstrap-based responsive layouts
-
-**Note:** A visible interface does not necessarily mean the corresponding backend service is available in this standalone repository. Authentication, orders, product data and payments should not be treated as live services.
-
-## Technologies
-
-**Frontend:** HTML5, CSS3, JavaScript, Bootstrap
-
-**Additional libraries and integrations referenced in the original project:** jQuery, Axios, Swiper
-
-**Original team backend (not my primary responsibility):** Node.js, Express, MongoDB
-
-## Repository layout
-
-```text
-moresecond-frontend-ui-case-study/
-├── index.html
-├── pages/
-├── css/
-├── js/
-├── assets/
-├── screenshots/
-└── README.md
-```
-
-## Running locally
-
-1. Download or clone this repository.
-2. Open `index.html` in a browser to inspect the frontend.
-3. If browser restrictions affect local file loading, serve the folder using a local development server (for example, VS Code Live Server).
-4. Some interactions may not work without the original project's backend and API configuration.
-
-**Known review item:** Check the navigation paths from `index.html` to the HTML files under `pages/` before publishing a live demo. Do not assume all links or API-dependent interactions are functional yet.
-
-## Screenshots
-
-Screenshots are stored in the [`screenshots/`](screenshots/) folder. Preview the files there; image embeds can be added once their exact filenames and contents have been verified.
-
-## What I learned
-
-This project gave me practical university-project experience in structuring multi-page interfaces, designing user journeys, implementing frontend interactions, and coordinating frontend work with a teammate responsible for backend services.
-
-## Next improvements
-
-- Verify and correct relative links between pages
-- Test cart, checkout and authentication UI interactions
-- Clearly mark backend-dependent features and any simulated flows
-- Add verified screenshots and a live demo only after testing
-- Improve form labels and accessibility where needed
-
-## Author
-
-**Fuk Sang Wong (Sam)**  
-Master of Information Technology, Deakin University  
-Sydney, Australia  
-[GitHub profile](https://github.com/Samwong077) · [Portfolio](https://github.com/Samwong077/Fuk-Sang-Wong-Sam-Portfolio)
+## Original contribution and provenance
+This is an archived university team project. The static demo changes were prepared after the original backend became unavailable; they should not be represented as original coursework or commercial production experience. The project is intended to demonstrate and discuss frontend structure and UI decisions, not a complete deployed e-commerce platform.
